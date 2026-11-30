@@ -1,0 +1,17 @@
+name: week11_performance_optimization
+description: Flutter performance optimization lab for week 11.
+publish_to: none
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
